@@ -47,7 +47,7 @@ Then run:
 
 ```terminal
 make -j7;
-make --install
+make install
 ```
 This may take a while. To speed up the installation we use -j flag to specify the number of cores used in the process. We recommend to use n-1 cores available on your Mac. 
 
