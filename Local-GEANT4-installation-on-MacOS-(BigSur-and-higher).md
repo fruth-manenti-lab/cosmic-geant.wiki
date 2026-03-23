@@ -16,8 +16,8 @@ brew install xerces-c;
 Preferably from your home directory run:
 
 ```terminal
-wget https://gitlab.cern.ch/geant4/geant4/-/archive/v11.1.2/geant4-v11.1.2.tar.gz;
-tar -xzf geant4-v11.1.2.tar.gz;
+wget https://gitlab.cern.ch/geant4/geant4/-/archive/v11.3.2/geant4-v11.3.2.tar.gz;
+tar -xzf geant4-v11.3.2.tar.gz;
 ```
 
 # Installing GEANT4
@@ -26,9 +26,9 @@ mkdir geant4;
 cd geant4;
 mkdir build;
 mkdir geant4-install;
-mv ../geant4-v11.1.2 ./geant4-v11.1.2;
+mv ../geant4-v11.3.2 ./geant4-v11.3.2;
 cd build;
-ccmake ../geant4-v11.1.2;
+ccmake ../geant4-v11.3.2;
 ```
 
 Press `c` to configure. Change install prefix to `your_geant4_dir_path/install`. Have options listed below enabled. 
